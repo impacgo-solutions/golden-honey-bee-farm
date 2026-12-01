@@ -29,6 +29,7 @@ function sitemap(): Plugin {
 }
 
 export default defineConfig({
+  base: process.env.BASE_PATH ?? '/',
   plugins: [react(), tailwindcss(), imagetools(), sitemap()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   build: {
