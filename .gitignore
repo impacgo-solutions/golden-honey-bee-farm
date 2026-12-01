@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# private client files (not needed by the site)
+*.pdf
+Screenshot*.png
+golden-honey-logo.png
+founder-k-sriramaraju.png
